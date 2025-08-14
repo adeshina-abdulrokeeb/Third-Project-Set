@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.topsection {
+  /* width: 90%;  */
+  /* margin-top: 98px; */
+  background-image: url('./images/background-image.png');
+  background-repeat: repeat;
+  padding-top: 98px;
+  padding-bottom: 71px;
+  
+}
+
+.header {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  background-color: transparent;
+}
+
+.brachialis {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.design {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700px;
+  font-size: 25px;
+  line-height: 100%;
+  color: #0078E7;
+  width: 181px;
+  height: 38px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-right: 67px;
+}
+
+.nav {
+  padding: 8px 20px 8px 20px;
+  height: 30px;
+  /*display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;*/
+}
+
+ul {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #000;
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 30px;
+  gap: 82px;
+}
+
+button {
+  width: 213px;
+  height: 58px;
+  border-radius: 29.5px;
+  padding: 14px 47px 14px 47px;
+  background-color: #0078E7;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700px;
+  line-height: 100%;
+  box-shadow: 1px 1px 2px #000000 25%;
+  cursor: pointer;
+  justify-content: space-between;
+  border: 1px solid #0078E7;
+}
+
+.villain {
+  margin-left: 70px;
+}
+
+.got-you {
+  width: 573px;
+  height: 39px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 86px;
+  letter-spacing: 7px;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #717171;
+}
+
+.goodwork {
+  width: 573px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 72px;
+  line-height: 86px;
+}
+
+.markthrough {
+  margin-right: 100px;
+}
+
+.vertical-line {
+  border-left: 1px solid #B4B4B4; 
+  height: 223px;
+  position: absolute;
+  left: 45%;
+  margin-left: -0.5px;
+  top: 330px;
+}
+
+.lorem {
+  width: 730px;
+  height: 187px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  font-style: normal;
+  margin-bottom: 118px;
+  margin-left: 106px;
+  line-height: 41.5px;
+  letter-spacing: 0%;
+  color: #5A5A5A;
+}
+
+.heroSection {
+  width: 90%;
+  display: flex;
+  margin-top: 83px;
+}
+
+.bottomsection {
+  display: inline-block;
+  margin-left: 70px;
+  width: 1448px;
+  height: 498px;
+}
+
+.space1 {
+  width: 547px;
+  margin-right: 32px;
+  margin-bottom: 32px;
+}
+
+.space2 {
+  width: 271px;
+  margin-right: 32px;
+  margin-bottom: 32px;
+}
+
+.space3 {
+  width: 531px;
+  margin-bottom: 32px;
+}
+
+.space4 {
+  width: 381px;
+  margin-right: 34px;
+}
+
+.space5 {
+  width: 434px;
+  margin-right: 34px;
+}
+
+.space6 {
+  width: 531px;
+}
